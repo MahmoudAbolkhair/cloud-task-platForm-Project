@@ -10,7 +10,6 @@ A learning/portfolio project: React + FastAPI + PostgreSQL, containerized with D
 - ECR: container image registry.
 - CloudWatch: application logs.
 - IAM: ECS task execution permissions.
-(cloud-task-platform\photo\Screenshot 2026-12-26 185458.png)
 
 ## Run locally
 
