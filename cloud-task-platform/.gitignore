@@ -1,0 +1,12 @@
+.env
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+.terraform.lock.hcl
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

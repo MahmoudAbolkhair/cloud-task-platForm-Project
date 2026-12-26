@@ -1,0 +1,2 @@
+-- Tables are created by SQLAlchemy when the API starts.
+-- This file is retained for future database initialization extensions.
